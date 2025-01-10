@@ -8,12 +8,12 @@ version = "0.1.0"
 cc = "1.0"
 
 [dependencies]
-criterion = "0.3"
+criterion = "0.5"
 jumprope = { path = ".." }
-rand = { version = "0.8", features = ["small_rng"] }
+rand = { version = "0.8", default-features = false, features = ["small_rng"] }
 ropey = "1.6.0"
 xi-rope = "0.3.0"
-an-rope = { version = "0.3.1", features = ["tendril"] }
+an-rope = "0.3.1" # tendril feature will improve performance, but it uses an outdated dependency, which doesn't build on newer rustc versions
 crdt-testdata = { path = "../crdt-testdata" }
 #crop = { path = "../../../3rdparty/crop" }
 crop = { git = "https://github.com/noib3/crop" }
